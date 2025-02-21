@@ -1,0 +1,9 @@
+csv_path,model_name,model_type,model_config
+AGNEWS_TEXTFOOLER_LORA_BERT.csv,asm3515/merged-bert-agnews-lora,Lora,BERT
+AGNEWS_TEXTFOOLER_BERT_UNCASED.csv,textattack/bert-base-uncased-ag-news,Full,BERT
+AGNEWS_TEXTFOOLER_LORA_DISTILLBERT.csv,asm3515/merged-distillbert-agnews-lora,Lora,DistillBert
+AGNEWS_TEXTFOOLER_DISTILLBERT_UNCASED.csv,textattack/distilbert-base-uncased-ag-news,Full,DistillBert
+asm3515_merged-albert-agnews-lora_fancyzhx_ag_news_textfooler.csv,asm3515/merged-albert-agnews-lora,Lora,Albert
+textattack_albert-base-v2-ag-news_fancyzhx_ag_news_textfooler.csv,textattack/albert-base-v2-ag-news,Full,Albert
+AGNEWS_TEXTFOOLER_LORA_ROBERTA.csv,asm3515/merged-roberta-agnews-lora,Lora,Roberta
+AGNEWS_TEXTFOOLER_ROBERTA.csv,textattack/roberta-base-ag-news,Full,Roberta

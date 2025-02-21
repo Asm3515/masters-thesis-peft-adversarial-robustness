@@ -1,3 +1,9 @@
 csv_path,model_name,model_type,model_config
-/mnt/data/sample1.csv,bert-base-uncased,Lora,BERT
-/mnt/data/sample2.csv,roberta-base,Full,RoBERTa
+,,Lora,BERT
+,,Full,BERT
+,,Lora,DistillBert
+,,Full,DistillBert
+,,Lora,Albert
+,,Full,Albert
+,,Lora,Roberta
+,,Full,Roberta

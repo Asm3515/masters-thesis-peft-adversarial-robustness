@@ -1,0 +1,9 @@
+csv_path,model_name,model_type,model_config
+asm3515_merged-bert-IMDB-lora_stanfordnlp_imdb_bae.csv,asm3515/merged-bert-IMDB-lora,Lora,BERT
+textattack_bert-base-uncased-imdb_stanfordnlp_imdb_bae.csv,textattack/bert-base-uncased-imdb,Full,BERT
+asm3515_merged-distillbert-imdb-lora_stanfordnlp_imdb_bae.csv,asm3515/merged-distillbert-imdb-lora,Lora,DistillBert
+textattack_distilbert-base-uncased-imdb_stanfordnlp_imdb_bae.csv,textattack/distilbert-base-uncased-imdb,Full,DistillBert
+asm3515_merged-albert-imdb-lora_stanfordnlp_imdb_bae.csv,asm3515/merged-albert-imdb-lora,Lora,Albert
+textattack_albert-base-v2-imdb_stanfordnlp_imdb_bae.csv,textattack/albert-base-v2-imdb,Full,Albert
+asm3515_merged-roberta-imdb-lora_stanfordnlp_imdb_bae.csv,asm3515/merged-roberta-imdb-lora,Lora,Roberta
+textattack_roberta-base-imdb_stanfordnlp_imdb_bae.csv,textattack/roberta-base-imdb,Full,Roberta

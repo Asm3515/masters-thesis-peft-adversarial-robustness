@@ -1,0 +1,9 @@
+csv_path,model_name,model_type,model_config
+asm3515_merged-bert-sst2-model-lora_stanfordnlp_sst2_bae.csv,asm3515/merged-bert-sst2-model-lora,Lora,BERT
+textattack_bert-base-uncased-SST-2_stanfordnlp_sst2_bae.csv,textattack/bert-base-uncased-SST-2,Full,BERT
+asm3515_merged-distillbert-sst2-model-lora_stanfordnlp_sst2_bae.csv,asm3515/merged-distillbert-sst2-model-lora,Lora,DistillBert
+textattack_distilbert-base-uncased-SST-2_stanfordnlp_sst2_bae.csv,textattack/distilbert-base-uncased-SST-2,Full,DistillBert
+asm3515_merged-albert-sst2-lora_stanfordnlp_sst2_bae.csv,asm3515/merged-albert-sst2-lora,Lora,Albert
+textattack_albert-base-v2-SST-2_stanfordnlp_sst2_bae.csv,textattack/albert-base-v2-SST-2,Full,Albert
+asm3515_merged-roberta-sst2-model-lora_stanfordnlp_sst2_bae.csv,asm3515/merged-roberta-sst2-model-lora,Lora,Roberta
+textattack_roberta-base-SST-2_stanfordnlp_sst2_bae.csv,textattack/roberta-base-SST-2,Full,Roberta
